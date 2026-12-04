@@ -24,12 +24,6 @@ jobs:
     with:
       pre-commit: true
       lint-args: -m check
-      runtime-paths: |
-        tap_transifex/**
-        tests/**
-        pyproject.toml
-        uv.lock
-        .github/workflows/**
     secrets:
       test-env: |
         TAP_TRANSIFEX_TOKEN=${{ secrets.TAP_TRANSIFEX_TOKEN }}
